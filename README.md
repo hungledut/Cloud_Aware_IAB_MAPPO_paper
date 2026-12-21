@@ -4,7 +4,7 @@ This repository is the implementation of *"Cloud-Aware Multi-UAV Deployment in F
 
 ### Proposed MAPPO-based framework
 <p align="center">
-  <img src="figures/CTDE-based_MADRL_framework.png" alt="framework" width="800">
+  <img src="figures/CTDE-based_MADRL_framework.png" alt="framework" width="750">
 
 ### Create needed folder before training
 We need to create needed folder before training: <br>
