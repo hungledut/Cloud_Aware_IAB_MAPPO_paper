@@ -1,0 +1,6 @@
+__pycache__/
+data_train/
+for_saving_model/
+runs/
+/Model_final/
+MADQN
