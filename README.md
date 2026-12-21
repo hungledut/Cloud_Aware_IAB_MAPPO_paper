@@ -2,6 +2,10 @@
 
 This repository is the implementation of *"Cloud-Aware Multi-UAV Deployment in FSO-Based Integrated Access and Backhaul Networks via MAPPO"* paper. This work has been accepted to *"IEEE Transactions on Cognitive Communications and Networking"* 
 
+### Proposed MAPPO-based framework
+<p align="center">
+  <img src="figures/CTDE-based_MADRL_framework.png" alt="framework" width="500">
+
 ### Create needed folder before training
 We need to create needed folder before training: <br>
 - [data_train](data_train): to save your reward each episode <br>
