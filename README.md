@@ -52,7 +52,7 @@ py MAPPO_test.py --episode_limit 900 --consider_cloud 0 --testing 1
 
 ### Citation
 ```bibtex
-@ARTICLE{11859841,
+@ARTICLE{hungmappo2026,
   author={Le, Hung V. and Le, Hoang D. and Dao, Duy-Tuan and Pham, Anh T.},
   journal={IEEE Transactions on Cognitive Communications and Networking}, 
   title={Cloud-Aware Multi-UAV Deployment in FSO-Based Integrated Access and Backhaul Networks via MAPPO}, 
