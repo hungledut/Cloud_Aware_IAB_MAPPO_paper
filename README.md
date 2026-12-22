@@ -50,6 +50,20 @@ Test without considering cloud
 py MAPPO_test.py --episode_limit 900 --consider_cloud 0 --testing 1
 ~~~
 
+```bibtex
+@ARTICLE{11859841,
+  author={Le, Hung V. and Le, Hoang D. and Dao, Duy-Tuan and Pham, Anh T.},
+  journal={IEEE Transactions on Cognitive Communications and Networking}, 
+  title={Cloud-Aware Multi-UAV Deployment in FSO-Based Integrated Access and Backhaul Networks via MAPPO}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-1},
+  keywords={Integrated access and backhaul networks;free-space optics;optimization;deep reinforcement learning},
+  doi={10.1109/TCCN.2026.3766186}}
+
+```
+
 <!-- ### Simulation 
 <p align="center">
   <img src="figures/UAV_animation.gif" alt="framework" width="500">
