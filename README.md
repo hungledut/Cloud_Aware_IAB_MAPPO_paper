@@ -1,6 +1,6 @@
 ## Cloud-Aware Multi-UAV Deployment in FSO-Based Integrated Access and Backhaul Networks via MAPPO
 
-This repository is the implementation of *"Cloud-Aware Multi-UAV Deployment in FSO-Based Integrated Access and Backhaul Networks via MAPPO"* paper. This work has been accepted to *"IEEE Transactions on Cognitive Communications and Networking"* 
+This repository is the implementation of [Cloud-Aware Multi-UAV Deployment in FSO-Based Integrated Access and Backhaul Networks via MAPPO](https://ieeexplore.ieee.org/document/11859841) paper. This work has been accepted to *"IEEE Transactions on Cognitive Communications and Networking"* 
 
 ### Proposed MAPPO-based framework
 <p align="center">
